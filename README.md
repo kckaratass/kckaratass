@@ -1,18 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0284c7&height=200&section=header&text=Kadir%20Can%20Karata%C5%9F&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Computer%20Engineering%20%7C%20AI%2C%20Deep%20Learning%20%26%20Backend%20Development&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Kadir Can Karataş Header" />
+<img src="./assets/header.svg" width="100%" alt="Kadir Can Karataş Header" />
 
-<br />
+<br /><br />
 
-<a href="https://www.linkedin.com/in/kadir-can-karatas-539801290" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="https://medium.com/@kckaratass" target="_blank">
-  <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
-</a>
-<a href="mailto:kadircankaratass@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+<a href="https://www.linkedin.com/in/kadir-can-karatas-539801290" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
+&nbsp;
+<a href="https://medium.com/@kckaratass" target="_blank"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+&nbsp;
+<a href="mailto:kadircankaratass@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
@@ -130,4 +126,4 @@ I'm a **4th-year Computer Engineering** student at **Bolu Abant İzzet Baysal Un
 
 <br />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0284c7&height=90&section=footer" width="100%" alt="Footer" />
+<img src="./assets/footer.svg" width="100%" alt="Footer" />
